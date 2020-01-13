@@ -27,3 +27,12 @@ Step through the following to recreate the template.
     2. `.eslintrc.json`
 
 1. Setup support to [analyze the bundle size](https://create-react-app.dev/docs/analyzing-the-bundle-size/).
+
+1. Install libraries.
+
+    `yarn add axios redux react-redux react-router-dom @types/react-router-dom styled-components @types/styled-components`
+
+1. Install Typescript type information for the libraries installed.
+
+    `yarn add @types/react-router-dom @types/styled-components`
+
