@@ -1,5 +1,5 @@
 Step through the following to recreate the template.
-1. Prerequisites - install the following
+1. Prerequisites - install the following.
     1. [NodeJs](https://nodejs.org)
     2. [Yarn](https://yarnpkg.com/lang/en/)
     3. [VSCode](https://code.visualstudio.com/)
@@ -19,7 +19,7 @@ Step through the following to recreate the template.
 
     `yarn create react-app my-app --template typescript`
 
-1. Create-react-app comes with ESLint support. Extend the lint rules with [eslint-config-airbnb](https://www.npmjs.com/package/eslint-config-airbnb)
+1. Create-react-app comes with ESLint support. Extend the lint rules with [eslint-config-airbnb](https://www.npmjs.com/package/eslint-config-airbnb).
     1. `yarn add -D eslint-config-airbnb`
 
 1. Copy the following files/folders from this template project to the newly created project.
@@ -36,3 +36,16 @@ Step through the following to recreate the template.
 
     `yarn add @types/react-router-dom @types/styled-components`
 
+1. Add support for end-to-end testing using [Cypress](https://www.cypress.io/).
+
+    1. Install Cypress
+
+        `yarn add -D cypress`
+    1. In the `scripts:{...}` section of `package.json`, add following.
+
+        `"cypress:open": "cypress open"`
+    1. Run following command which upon first run will create a folder named 'cypress' in the root project folder.
+
+        `yarn run cypress:open`
+    1. Delete all the files/folders inside folder `cypress/integration`.
+    1. Copy `cypress/tsconfig.json` from this template project to your project.
