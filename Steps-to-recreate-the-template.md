@@ -2,5 +2,28 @@ Step through the following to recreate the template.
 1. Prerequisites - install the following
     1. [NodeJs](https://nodejs.org)
     2. [Yarn](https://yarnpkg.com/lang/en/)
+    3. [VSCode](https://code.visualstudio.com/)
+        1. Install following VSCode extensions:
+        ```
+        {
+          "recommendations": [
+            "dbaeumer.vscode-eslint",
+            "orta.vscode-jest",
+            "msjsdiag.debugger-for-chrome",
+            "jpoissonnier.vscode-styled-components"
+          ]
+        }
+        ```
+
 1. Bootstrap a react project with [create-react-app](https://create-react-app.dev/docs/adding-typescript/) using the following command. It will create the project with TypeScript support. 
-`yarn create react-app my-app --template typescript`
+
+    `yarn create react-app my-app --template typescript`
+
+1. Create-react-app comes with ESLint support. Extend the lint rules with [eslint-config-airbnb](https://www.npmjs.com/package/eslint-config-airbnb)
+    1. `yarn add -D eslint-config-airbnb`
+
+1. Copy the following files/folders from this template project to the newly created project.
+    1. `.vscode`
+    2. `.eslintrc.json`
+
+1. Setup support to [analyze the bundle size](https://create-react-app.dev/docs/analyzing-the-bundle-size/).
