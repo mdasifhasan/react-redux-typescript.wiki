@@ -19,15 +19,6 @@ Step through the following to recreate the template.
 
     `yarn create react-app my-app --template typescript`
 
-1. Create-react-app comes with ESLint support. Extend the lint rules with [eslint-config-airbnb](https://www.npmjs.com/package/eslint-config-airbnb).
-    1. `yarn add -D eslint-config-airbnb`
-
-1. Copy the following files/folders from this template project to the newly created project.
-    1. `.vscode`
-    2. `.eslintrc.json`
-
-1. Setup support to [analyze the bundle size](https://create-react-app.dev/docs/analyzing-the-bundle-size/).
-
 1. Install libraries.
 
     `yarn add axios redux react-redux react-router-dom @types/react-router-dom styled-components @types/styled-components`
@@ -49,3 +40,13 @@ Step through the following to recreate the template.
         `yarn run cypress:open`
     1. Delete all the files/folders inside folder `cypress/integration`.
     1. Copy `cypress/tsconfig.json` from this template project to your project.
+
+1. Create-react-app comes with ESLint support. Extend the lint rules with [eslint-config-airbnb](https://www.npmjs.com/package/eslint-config-airbnb).
+    1. `yarn add -D prettier eslint-config-prettier eslint-plugin-prettier eslint-plugin-cypress `
+
+1. Copy the following files/folders from this template project to the newly created project.
+    1. `.vscode`
+    2. `.eslintrc.json`
+    3. `.prettierrc`
+
+1. Setup support to [analyze the bundle size](https://create-react-app.dev/docs/analyzing-the-bundle-size/).
