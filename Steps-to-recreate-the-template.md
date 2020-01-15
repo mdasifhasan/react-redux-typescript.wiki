@@ -21,7 +21,7 @@ Step through the following to recreate the template.
 
 1. Install libraries.
 
-    `yarn add axios redux react-redux react-router-dom @types/react-router-dom styled-components @types/styled-components`
+    `yarn add axios redux react-redux react-router-dom @types/react-router-dom styled-components @types/styled-components react-router @types/react-router redux-thunk connected-react-router history`
 
 1. Install Typescript type information for the libraries installed.
 
